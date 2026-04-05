@@ -260,12 +260,3 @@ If you have ideas, open an issue. If you have code, open a PR. All skill levels 
 
 ---
 
-## License
-
-MIT
-
----
-
-<p align="center">
-  <sub>Open source. Built for the 2026 World Cup content wave. Ship clips, not excuses.</sub>
-</p>
