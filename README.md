@@ -91,8 +91,8 @@ pip install "scenedetect[opencv]" edge-tts numpy Pillow
 ### Install
 
 ```bash
-git clone https://github.com/youruser/clipfarmer.git
-cd clipfarmer
+git clone https://github.com/Redwane-stdy/ClipFarmer.git
+cd ClipFarmer
 go build -o clipfarmer .
 ```
 
